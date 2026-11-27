@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<persona>
+    <nombre>Nubia</nombre>
+    <apellidos>Montesinos</apellidos>
+    <edad>20</edad>
+    <ciudad>Málaga</ciudad>
+    <pais>España</pais>
+</persona>
+
+<!-- ¿Por qué XML permite representar esta información de una forma estructurada? -->
+<!-- Para poder trabajar la información de manera más sencilla y ordenada. Además, los programas pueden reconocer dicha estructura -->

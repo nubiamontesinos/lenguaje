@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<instituto>
+
+    <nombre>IES Tecnológico</nombre>
+
+    <direccion>
+        <calle>Calle Mayor</calle>
+        <numero>25</numero>
+        <localidad>Málaga</localidad>
+    </direccion>
+
+    <contacto>
+        <telefono>952000000</telefono>
+        <telefono2>655555555<telefono2>
+        <email>info@instituto.es</email>
+    </contacto>
+
+    <alumnos>
+        <alumno id="001">
+            <nombre>Lucía</nombre>
+            <curso>1º</curso>
+            <edad>19</edad>
+        </alumno>
+
+        <alumno id="002">
+            <nombre>Carlos</nombre>
+            <curso>1º</curso>
+            <edad>21</edad>
+        </alumno>
+
+        <alumno id="003">
+            <nombre>Nubia</nombre>
+            <curso>1º DAM</curso>
+            <edad>20</edad>
+    </alumnos>
+
+</instituto>

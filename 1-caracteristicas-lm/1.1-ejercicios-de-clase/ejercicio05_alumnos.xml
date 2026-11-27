@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- 
+    • Un identificador.
+    • Nombre.
+    • Apellidos.
+    • Curso.
+    • Edad.
+
+-->
+
+<alumnos>
+    <alumno id=A001>
+        <nombre>Nubia</nombre>
+        <apellidos>Montesinos Martín</apellidos>
+        <curso>1º DAM</curso>
+        <edad>20</edad>
+    </alumno>
+
+    <alumno id=A002>
+            <nombre>Darío</nombre>
+            <apellidos>Villena Rosado</apellidos>
+            <curso>2º Bachillerato</curso>
+            <edad>17</edad>
+    </alumno>
+
+    <alumno id=A003>
+        <nombre>Mónica</nombre>
+        <apellidos>Martín García</apellidos>
+        <curso>1º DAW</curso>
+        <edad>47</edad>
+    </alumno>
+
+    <alumno id=A004>
+        <nombre>Paqui</nombre>
+        <apellidos>Rosado Racero</apellidos>
+        <curso>1º ASIR</curso>
+        <edad>50</edad>
+    </alumno>
+</alumnos>

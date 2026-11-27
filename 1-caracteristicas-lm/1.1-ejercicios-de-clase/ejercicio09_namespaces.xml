@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<datos xmlns:web="http://ejemplo.com/vocabulario/web"
+       xmlns:persona="http://ejemplo.com/vocabulario/persona">
+
+    <web:pagina>
+        <web:titulo>Mi primera página</web:titulo>
+        <web:autor>Nubia Montesinos</web:autor>
+    </web:pagina>
+
+    <persona:persona>
+        <persona:nombre>Nubia</persona:nombre>
+        <persona:apellidos>Montesinos Martín</persona:apellidos>
+    </persona:persona>
+
+</datos>   

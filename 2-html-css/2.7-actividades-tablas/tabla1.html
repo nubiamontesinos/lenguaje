@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posición Equipos</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            color: #222222;
+            margin: 24px;
+        }
+
+        .tabla-clasificacion {
+            width: 100%;
+            max-width: 520px;
+            border-collapse: collapse;
+        }
+
+        /* Cabecera */
+        .tabla-clasificacion thead th {
+            text-transform: uppercase;
+            font-weight: 500;
+            font-size: 0.85rem;
+            color: #222222;
+            padding: 12px 10px;
+            text-align: center;
+            border-bottom: 2px solid #c8102e;
+            white-space: nowrap;
+        }
+
+        .tabla-clasificacion thead th:nth-child(2) {
+            text-align: left;
+        }
+
+
+        /* Filas del cuerpo */
+        .tabla-clasificacion tbody tr {
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        .tabla-clasificacion tbody tr:nth-child(even) {
+            background-color: #f6f6f6;
+        }
+
+        /* Celdas */
+        .tabla-clasificacion tbody td {
+            padding: 12px 10px;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        /* Posición */
+        .tabla-clasificacion tbody td:first-child {
+            font-weight: 700;
+            width: 65px;
+        }
+
+        /* Franjas laterales de estado según clasificación */
+        .tabla-clasificacion tbody tr.clasificado td:first-child {
+            border-left: 4px solid #1e9e4a;
+        }
+
+        .tabla-clasificacion tbody tr.repechaje td:first-child {
+            border-left: 4px solid #eab308;
+        }
+
+        .tabla-clasificacion tbody tr.eliminado td:first-child {
+            border-left: 4px solid #d1d5db;
+        }
+
+        /* Columna Equipos */
+        .tabla-clasificacion tbody td:nth-child(2) {
+            text-align: left;
+        }
+
+        .equipo {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #1a56db;
+            text-decoration: underline;
+            font-weight: 400;
+        }
+
+        .equipo:hover {
+            color: #1e40af;
+        }
+
+        .equipo img {
+            width: 22px;
+            height: 15px;
+            object-fit: cover;
+            border: 1px solid rgba(0, 0, 0, 0.15);
+            display: block;
+        }
+
+        /* Puntos (PT) destacados */
+        .tabla-clasificacion tbody td:nth-child(3) {
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <table class="tabla-clasificacion">
+        <thead>
+            <tr>
+                <th>Posición</th>
+                <th class="ordenable">Equipos</th>
+                <th class="ordenable">PT</th>
+                <th class="ordenable">PJ</th>
+                <th class="ordenable">PG</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="clasificado">
+                <td>1</td>
+                <td>
+                    <a class="equipo">
+                        <img src="https://flagcdn.com/w40/es.png" alt="Bandera de España">
+                        <span>España</span>
+                    </a>
+                </td>
+                <td>4</td>
+                <td>2</td>
+                <td>1</td>
+            </tr>
+            <tr class="clasificado">
+                <td>2</td>
+                <td>
+                    <a class="equipo">
+                        <img src="https://flagcdn.com/w40/jp.png" alt="Bandera de Japón">
+                        <span>Japón</span>
+                    </a>
+                </td>
+                <td>3</td>
+                <td>2</td>
+                <td>1</td>
+            </tr>
+            <tr class="repechaje">
+                <td>3</td>
+                <td>
+                    <a class="equipo">
+                        <img src="https://flagcdn.com/w40/cr.png" alt="Bandera de Costa Rica">
+                        <span>Costa Rica</span>
+                    </a>
+                </td>
+                <td>3</td>
+                <td>2</td>
+                <td>1</td>
+            </tr>
+            <tr class="eliminado">
+                <td>4</td>
+                <td>
+                    <a class="equipo">
+                        <img src="https://flagcdn.com/w40/de.png" alt="Bandera de Alemania">
+                        <span>Alemania</span>
+                    </a>
+                </td>
+                <td>1</td>
+                <td>2</td>
+                <td>0</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

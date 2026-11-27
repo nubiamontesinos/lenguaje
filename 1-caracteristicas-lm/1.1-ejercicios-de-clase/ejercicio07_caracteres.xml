@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tienda>
+    <productos>
+        <producto>
+            <nombre>Procesador Intel &amp; AMD</nombre>
+            <descripcion>Procesadores de última generación para ordenadores de escritorio.</descripcion>
+            <precio>350 euros</precio>
+        </producto>
+        <producto>
+            <nombre>Ordenador &lt;portátil&gt;</nombre>
+            <caracteristicas>Pantalla de 24 pulgadas</caracteristicas>
+            <precio>Precio &gt; 500 euros</precio>
+        </producto>
+    </productos>
+</tienda>
+
+<!-- &amp;	& -->
+<!-- &lt;	< -->
+<!-- &gt;	> -->

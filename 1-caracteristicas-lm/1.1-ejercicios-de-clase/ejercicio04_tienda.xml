@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<tienda>
+    <productos>
+        <producto>
+            <nombre>Razer Raptor 27</nombre>
+            <marca>Razer</marca>
+            <modelo>RZ39-03500100-R3U1</modelo>
+            <precio>Alrededor de 450 €</precio>
+            <tipo>Monitor</tipo>
+            <disponible>No</disponible>
+        </producto>
+
+       <producto>
+            <nombre>LG UltraGear 27G610A-B</nombre>
+            <marca>LG</marca>
+            <modelo>27G610A-B</modelo>
+            <precio>Alrededor de 170 €</precio>
+            <tipo>Monitor</tipo>
+            <disponible>Sí</disponible>
+        </producto>
+
+        <producto>
+            <nombre>Razer Huntsman Mini</nombre>
+            <marca>Razer</marca>
+            <modelo>RZ03-03390200-R3M1</modelo>
+            <precio>Alrededor de 90 €</precio>
+            <tipo>Teclado</tipo>
+            <disponible>Sí</disponible>
+        </producto>
+
+        <producto>
+            <nombre>Razer Viper Mini</nombre>
+            <marca>Razer</marca>
+            <modelo>serie RZ01-0325</modelo>
+            <precio>100€</precio>
+            <tipo>Ratón</tipo>
+            <disponible>Sí</disponible>
+        </producto>
+    <productos>
+</tienda>
+<!-- ¿Por qué podría ser útil almacenar los productos de una tienda mediante XML? -->
+<!-- Para poder mantener una lista ordenada de productos; una pequeña "base de datos" -->

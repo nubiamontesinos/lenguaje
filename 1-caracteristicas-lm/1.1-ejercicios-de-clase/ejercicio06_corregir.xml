@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<curso>
+    <nombre>Lenguajes de marcas</nombre>
+    <horas>200</horas>
+    <profesor>María García</profesor>
+    <alumnos>
+        <alumno>
+            <nombre>Ana</nombre>
+        </alumno>
+        <alumno>
+            <nombre>Pedro</nombre>
+        </alumno>
+        <alumno>
+            <nombre>Nubia</nombre>
+        </alumno>
+        <alumno>
+            <nombre>Darío</nombre>
+        </alumno>
+    </alumnos>
+</curso>
+
+<!-- He tenido que añadir una etiqueta de cierre en la línea 9-->
+<!-- He tenido que poner la etiqueta de nombre en minúscula en la línea 4-->
+<!-- >He tenido que anidar alumnos, alumno, nombre-->
+<!-- Añado 2 alumnos más (4 en total)-->

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<catalogo>
+
+    <peliculas>
+        <pelicula>
+            <titulo>El Castillo Ambulante</titulo>
+            <director>Hayao Miyazaki</director>
+            <anio>2010</anio>
+            <genero>Fantasía</genero>
+        </pelicula>
+        <pelicula>
+            <titulo>Interestelar</titulo>
+            <director>Christopher Nolan</director>
+            <anio>2014</anio>
+            <genero>Ciencia Ficción</genero>
+        </pelicula>
+        <pelicula>
+            <titulo>El Viaje de Chihiro</titulo>
+            <director>Hayao Miyazaki</director>
+            <anio>2001</anio>
+            <genero>Fantasía</genero>
+        </pelicula>
+    </peliculas>
+
+    <videojuegos>
+        <videojuego>
+            <titulo>Undertale</titulo>
+            <plataforma>PC</plataforma>
+            <anio>2015</anio>
+            <genero>RPG de rol</genero>
+        </videojuego>
+        <videojuego>
+            <titulo>Hollow Knight</titulo>
+            <plataforma>PC</plataforma>
+            <anio>2017</anio>
+            <genero>Metroidvania</genero>
+        </videojuego>
+        <videojuego>
+            <titulo>Fields of Mistria</titulo>
+            <plataforma>PC</plataforma>
+            <anio>2024</anio>
+            <genero>Simulación y Rol</genero>
+        </videojuego>
+    </videojuegos>
+
+</catalogo>

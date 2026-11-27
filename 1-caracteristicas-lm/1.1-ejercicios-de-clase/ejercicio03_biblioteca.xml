@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<biblioteca>
+    <libro>
+        <titulo>El Castillo Ambulante</titulo>
+        <autor>Diana Wynne Jones</autor>
+        <anio>1986</anio>
+        <genero>Fantasía</genero>
+    </libro>
+
+    <libro>
+        <titulo>El Castillo en el Aire</titulo>
+        <autor>Diana Wynne Jones</autor>
+        <anio>1990</anio>
+        <genero>Fantasía</genero>
+    </libro>
+
+    <libro>
+        <titulo>La Casa de los Mil Pasillos</titulo>
+        <autor>Diana Wynne Jones</autor>
+        <anio>2008</anio>
+        <genero>Fantasía</genero>
+    </libro>
+</biblioteca>
+
+<!-- ¿Qué ocurriría si cada libro tuviera una estructura completamente diferente? -->
+<!-- Si cada libro tuviera una estructura diferente sería más difícil de clasificar -->

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<libro>
+    <titulo>El Castillo Ambulante</titulo>
+    <autor>
+        <nombre>Diana</nombre>
+        <apellidos>Wynne Jones</apellidos>
+    </autor>
+    <editorial>Noctura</editorial>
+    <anioPublicacion>1986</anioPublicacion>
+    <isbn>978-84-16858-78-1</isbn>
+    <genero>Fantasía</genero>
+</libro>
+
+<!-- ¿Qué ventaja tiene poder organizar la información en diferentes niveles? -->
+<!-- Que es más fácil y rápido de trabajar con la información que se muestra, pues hay una jerarquía clara -->
