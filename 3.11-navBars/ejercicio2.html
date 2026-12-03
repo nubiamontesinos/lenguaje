@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2</title>
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        nav {
+            background-color: orange;
+            width: 10%;
+            min-width: 120px;
+            height: 100vh; /* Necesario para que sepa a partir de qué alto activar el scroll */
+            position: fixed;
+            top: 0;
+            left: 0;
+            overflow-y: auto; /* Barra de scroll vertical solo si los enlaces desbordan la altura */
+        }
+        
+        nav ul {
+            margin:0;
+            padding:0;
+            list-style-type:none;
+        }
+
+
+        nav a {
+            padding:5%;
+            display:block;
+            color:black;
+            text-decoration: none;
+
+        }
+
+        nav a:hover {
+            background-color: green;
+            color:whitesmoke;            
+        }
+
+        div {
+            width: 90%;
+            float:left;
+            padding:1%;
+            margin-left: 120px;
+        }
+
+        div h1, div h2, div p {
+            margin-bottom: 10px;
+        }
+        
+    </style>
+</head>
+<body>
+   <nav>
+    <ul>
+        <li><a href="#Empresa">Empresa</a></li>
+        <li><a href="#Blog">Blog</a></li>
+        <li><a href="#Mapa">Mapa</a></li>
+        <li><a href="#Contáctanos">Contáctanos</a></li>
+    </ul>
+   </nav> 
+
+   <div>
+    <h1>Vertical Navbar - Columna</h1>
+    <h2>Try to scroll this area, and see how the sidenax sticks to the page</h2>
+    <p>Notice that we have set overflow:auto to sidenav. This will add a scroller when the sidenav is too long (for example if it has over 50 links inside of it)</p>
+    <p>Some text</p>
+    <p>Some text</p>
+    <p>Some text</p>
+    <p>Some text</p>
+    <p>Some text</p>
+    <p>Some text</p>
+    <p>Some text</p>
+    <p>Some text</p>
+</div>
+</body>
+</html>

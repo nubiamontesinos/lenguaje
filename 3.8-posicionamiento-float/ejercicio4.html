@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Actividad 3.8 float y clear">
+  <meta name="keywords" content="HTML, CSS, JavaScript">
+  <meta name="author" content="Nubia Montesinos">
+  <meta http-equiv="refresh" content="30">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 3.8 Ejercicio 4</title> 
+  <style>
+    * {
+      box-sizing: border-box; /* El padding no suma ancho extra */
+    }
+
+    body {
+      margin: 0; /* Para que no haya espacio en blanco alrededor */
+    }
+
+    .menu1 {
+      float: left;
+      width: 15%; /* Tiene que sumar 100% con las otras dos columnas*/
+      min-height: 100vh; /* Altura mínima de toda la pantalla */
+      background-color: lightgray;
+      padding: 15px;
+    }
+
+    .submenu2 {
+      float: right;
+      width: 18%; /* Tiene que sumar 100% con las otras dos columnas*/
+      min-height: 100vh;
+      background-color: #ededed;
+      padding: 15px;
+    }
+
+    .contenido {
+      margin-left: 16%; 
+      margin-right: 19%; 
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="menu1">
+    <h2>Menú 1</h2>
+    <p>Inicio</p>
+    <p>Proyectos</p>
+    <p>Equipo</p>
+    <p>Ajustes</p>
+  </div>
+
+  <div class="submenu2">
+    <h2>Submenú 2</h2>
+    <p>Todos los elementos</p>
+    <p>Recientes</p>
+    <p>Destacados</p>
+    <p>Archivados</p>
+  </div>
+
+  <div class="contenido">
+    <h1>Contenido Principal</h1>
+    <p>Esta es la sección principal más ancha a la derecha. Ocupa todo el espacio horizontal</p>
+    <br>
+    <p>Las dos columnas laterales usan.</p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Actividad 3.8 float y clear">
+  <meta name="keywords" content="HTML, CSS, JavaScript">
+  <meta name="author" content="Nubia Montesinos">
+  <meta http-equiv="refresh" content="30">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 3.8 Ejercicio 5</title> 
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif; /* Cambio la fuente */
+    }
+
+    header {
+      background-color: #f0f2f5;
+      padding: 18px 20px;
+      font-weight: bold;
+    }
+
+    .menu1 {
+      float: left;
+      width: 15%; /* Tiene que sumar 100% con las otras dos columnas*/
+      min-height: 100vh;
+      background-color: #eceeef;
+      padding: 20px 15px;
+    }
+
+    .submenu2 {
+      float: left;
+      width: 20%;
+      min-height: 100vh;
+      background-color: #f8f9fa;
+      padding: 20px 15px;
+    }
+
+    .contenido {
+      float: left;
+      width: 65%;
+      min-height: 100vh;
+      background-color: #fbfbfc;
+      padding: 25px 30px;
+    }
+
+    footer {
+      clear: both;
+      background-color: #f0f2f5;
+      text-align: center;
+      padding: 15px;
+      color: #555;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    Mi Sitio Web Minimalista
+  </header>
+
+  <div class="menu1">
+    <h3>Menú 1</h3>
+    <p>Inicio</p>
+    <p>Proyectos</p>
+    <p>Equipo</p>
+    <p>Ajustes</p>
+  </div>
+
+  <div class="submenu2">
+    <h3>Submenú 2</h3>
+    <p>Todos los elementos</p>
+    <p>Recientes</p>
+    <p>Destacados</p>
+    <p>Archivados</p>
+  </div>
+
+  <div class="contenido">
+    <h2>Contenido Principal</h2>
+    <p>Esta es la sección principal más ancha a la derecha.</p>
+    <p style="margin-top: 80%;">inferior.</p>  </div>
+
+  <footer>
+    © 2026 Diseño de Tres Columnas con Float y Clear
+  </footer>
+</body>
+</html>
