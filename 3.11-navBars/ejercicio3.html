@@ -1,14 +1,111 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        
-    </style>
+  <!-- Incluimos esta información a partir de ahora en nuestras páginas -->
+  <meta charset="UTF-8">
+  <meta name="description" content="Actividad 3.8 float y clear">
+  <meta name="keywords" content="HTML, CSS, JavaScript">
+  <meta name="author" content="Nubia Montesinos">
+  <meta http-equiv="refresh" content="30">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 3.8 Ejercicio 2</title> 
+  <style>
+    * {
+        padding:0;
+        margin:0;
+    }
+
+    .container{
+        display: flex;
+    }
+
+    .content {
+        flex:1;
+        padding: 15px;
+        margin: 15px;
+    }
+
+    .sidebar {
+        width: 20%;
+        height: 100vh;
+        background-color: orange;
+    }
+
+    .sidebar li {
+        list-style-type: none;
+    }
+
+    .sidebar a {
+        text-decoration: none;
+        color: black;
+        display: block;
+        padding: 15px;
+    }
+
+    .inicio a {
+        background-color: rgb(62, 197, 62);
+        color: antiquewhite;
+
+    }
+
+    .sidebar a:hover {
+        color:antiquewhite;
+        background-color: gray;
+    }
+
+    @media screen and (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        height: auto;
+    }
+    .sidebar ul {
+        display: flex;
+        justify-content: center;
+    }
+    .sidebar li {
+        flex: 1;
+    }
+    }
+
+    @media screen and (max-width: 400px) {
+    .sidebar ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    .sidebar li {
+        flex: none;
+    }
+    }   
+
+  </style>
+
 </head>
 <body>
-    
+    <div class="container">
+        <div class="content">
+            <h2>Responsive Navbar Example</h2>
+            <p>
+                He we use media queries to transform the vertical navbar to a horizontal navbar when the screen sice is 900px or less
+            </p> <br>
+            <p>
+                Another media query is for screens that are 400px or less, which will vertically stack and center the navbar links
+            </p> <br>
+            <p>
+                You will learn more about media queries and responsive web design later in our CSS Tutorial
+            </p> <br>
+            <h3>Resize the browser window to see the effect</h3>
+        </div>
+        <nav class="sidebar">
+        <ul>
+            <li class="inicio"><a href=#>Inicio</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contacto</a></li>
+            <li><a href="#">Nosotros</a></li>
+        </ul>
+    </nav>
+    </div>
 </body>
 </html>
